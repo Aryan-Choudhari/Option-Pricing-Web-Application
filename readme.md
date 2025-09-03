@@ -142,18 +142,5 @@ That's it! The Option Pricing Web Application is now running, and you can use it
 
 The frontend to the project has been contributed to by Ayush Aswal(https://github.com/Ayush583-Aswal).
 
-## Contributing
-
-We welcome contributions to the Option Pricing Web Application project! If you'd like to contribute, please follow these guidelines:
-
-1. Fork the repository and clone it to your local machine.
-2. Create a new branch for your feature or bug fix: `git checkout -b feature/new-feature`.
-3. Make your changes and test them thoroughly.
-4. Commit your changes with descriptive commit messages: `git commit -m "Add new feature"`.
-5. Push your changes to your fork: `git push origin feature/new-feature`.
-6. Submit a pull request to the `main` branch of the original repository.
-
-Please ensure that your code adheres to the project's coding standards and conventions. Also, provide a clear and detailed description of your changes in the pull request, along with any relevant documentation updates.
-
 ## Contact
 If you have any questions, feel free to reach out at aryanchoudhari09@gmail.com.
