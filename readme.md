@@ -10,8 +10,7 @@ This is a web application that allows users to calculate the prices of European 
    - [Frontend (index.html, styles.css, script.js)](#frontend-indexhtmlstaticsscss-scriptjs)
 4. [How to Run the Code](#how-to-run-the-code)
 5. [Contribution](#contribution)
-6. [Contributing](#contributing)
-7. [Contact](#contact)
+6. [Contact](#contact)
 
 ## Project Overview
 ![Option Pricing Web Application](./OptionPricing.gif)
